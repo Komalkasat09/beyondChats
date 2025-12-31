@@ -10,10 +10,7 @@ AI-powered article management system with web scraping and content enhancement.
 # 1. Install dependencies
 ./install-all.sh
 
-# 2. Add your Google AI API key to ai-updater/.env
-# Get key from: https://makersuite.google.com/app/apikey
-
-# 3. Run the application
+# 2. Run the application
 ./run-project.sh
 ```
 
@@ -48,7 +45,7 @@ Press `Ctrl+C` in the terminal running `./run-project.sh`
 ## Tech Stack
 
 - **Backend:** Express.js, TypeScript, Prisma, SQLite
-- **AI:** Google Gemini 1.5 Flash, Firecrawl API
+- **AI:** Groq, Firecrawl API
 - **Frontend:** React 18, Vite, Tailwind CSS, React Router
 
 ## API Endpoints
@@ -70,9 +67,9 @@ CORS_ORIGIN=http://localhost:5173,http://localhost:5174
 
 **ai-updater/.env:**
 ```env
-GOOGLE_API_KEY=your_api_key_here
+GROQ_API_KEY=your_api_key_here
 GEMINI_MODEL=gemini-1.5-flash
-FIRECRAWL_API_KEY=fc-8078e61dd20342f79ef1f6cf0b2ed23c
+FIRECRAWL_API_KEY=api_of_firecrawl
 BACKEND_API_URL=http://localhost:8000/api
 ```
 
