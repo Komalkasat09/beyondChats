@@ -19,7 +19,7 @@ AI-powered article management system with web scraping and content enhancement.
 
 **Access:** http://localhost:5173
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 beyondchats-assignment/
@@ -30,7 +30,7 @@ beyondchats-assignment/
 └── run-project.sh       # Start all services
 ```
 
-## 🔧 Commands
+## Commands
 
 **Scrape articles:**
 ```bash
@@ -45,13 +45,13 @@ cd ai-updater && npm run dev
 **Stop services:**
 Press `Ctrl+C` in the terminal running `./run-project.sh`
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** Express.js, TypeScript, Prisma, SQLite
 - **AI:** Google Gemini 1.5 Flash, Firecrawl API
 - **Frontend:** React 18, Vite, Tailwind CSS, React Router
 
-## 📋 API Endpoints
+## API Endpoints
 
 - `GET /api/articles` - List all articles
 - `GET /api/articles/:id` - Get article by ID
@@ -105,7 +105,7 @@ npx prisma migrate dev --name init
 - Article comparison (original vs enhanced)
 - Reference tracking
 
-## 📄 License
+##  License
 
 MIT
 
