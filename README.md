@@ -1,8 +1,10 @@
 # BeyondChats Full-Stack Assignment
 
 AI-powered article management system with web scraping and content enhancement.
+<img width="2940" height="1546" alt="image" src="https://github.com/user-attachments/assets/4c83e9b5-7127-4c94-9137-628f267a4af8" />
 
-## 🚀 Quick Start
+
+## Quick Start
 
 ```bash
 # 1. Install dependencies
@@ -57,7 +59,7 @@ Press `Ctrl+C` in the terminal running `./run-project.sh`
 - `PUT /api/articles/:id` - Update article
 - `DELETE /api/articles/:id` - Delete article
 
-## ⚙️ Environment Variables
+## Environment Variables
 
 **backend-nodejs/.env:**
 ```env
@@ -79,7 +81,7 @@ BACKEND_API_URL=http://localhost:8000/api
 VITE_API_URL=http://localhost:8000/api
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 **Port already in use:**
 ```bash
@@ -94,14 +96,14 @@ rm -f prisma/dev.db
 npx prisma migrate dev --name init
 ```
 
-## ✅ Features
+## Features
 
-- ✅ Web scraping from BeyondChats blog
-- ✅ RESTful API with CRUD operations
-- ✅ AI-powered content enhancement
-- ✅ Modern responsive UI
-- ✅ Article comparison (original vs enhanced)
-- ✅ Reference tracking
+- Web scraping from BeyondChats blog
+- RESTful API with CRUD operations
+- AI-powered content enhancement
+- Modern responsive UI
+- Article comparison (original vs enhanced)
+- Reference tracking
 
 ## 📄 License
 
